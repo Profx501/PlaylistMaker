@@ -1,7 +1,6 @@
 package com.practicum.playlistmaker
 
 import android.annotation.SuppressLint
-import android.content.Intent
 import android.os.Bundle
 import android.widget.ImageButton
 import android.widget.LinearLayout
@@ -20,8 +19,7 @@ class SettingsActivity : AppCompatActivity() {
             R.id.back_button
         )
         backButton.setOnClickListener {
-            val intent = Intent(this, MainActivity::class.java)
-            startActivity(intent)
+            finish()
         }
     }
 

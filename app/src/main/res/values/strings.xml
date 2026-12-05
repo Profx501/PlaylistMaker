@@ -10,4 +10,6 @@
     <string name="share_the_app">Поделиться приложением</string>
     <string name="write_in_support">Написать в поддержку</string>
     <string name="user_agreement">Пользовательское соглашение</string>
+    <string name="title_media">MEDIA</string>
+    <string name="title_search">SEARCH</string>
 </resources>
