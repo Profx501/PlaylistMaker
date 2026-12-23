@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
+    style="@style/ThemeStyle"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/white"
     android:orientation="vertical">
 
 
     <LinearLayout
-        android:id="@+id/settings_linear_layout"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal">
@@ -16,28 +15,14 @@
 
         <ImageButton
             android:id="@+id/back_button"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_gravity="center"
-            android:layout_marginStart="4dp"
-            android:layout_marginTop="4dp"
-            android:backgroundTint="@color/white"
+            style="@style/ImageButtonBackStyle"
             android:contentDescription="@string/description_back_button"
-            android:padding="12dp"
             android:src="@drawable/ic_back" />
 
 
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:paddingStart="12dp"
-            android:paddingTop="10dp"
-            android:paddingEnd="84dp"
-            android:paddingBottom="12dp"
-            android:text="@string/settings"
-            android:textColor="@color/black_200"
-            android:textSize="@dimen/text_size" />
+            style="@style/ImageButtonBackTitleStyle"
+            android:text="@string/settings" />
 
     </LinearLayout>
 
@@ -48,23 +33,18 @@
         android:orientation="horizontal">
 
         <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:paddingStart="@dimen/text_padding_start_settings"
-            android:paddingTop="@dimen/text_padding_top_settings"
-            android:paddingEnd="@dimen/text_padding_end_settings"
-            android:paddingBottom="@dimen/text_padding_bottom_settings"
-            android:text="@string/dark_theme"
-            android:textColor="@color/black"
-            android:textSize="@dimen/text_size_settings" />
+            style="@style/TextSettingsStyle"
+            android:text="@string/dark_theme" />
 
         <Switch
-            android:layout_width="match_parent"
+            android:id="@+id/switch_button"
+            android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:layout_marginTop="10dp"
             android:layout_marginEnd="6dp"
             android:layout_marginBottom="11dp"
+            android:layout_weight="1"
             tools:ignore="UseSwitchCompatOrMaterialXml" />
 
 
@@ -77,25 +57,12 @@
         android:orientation="horizontal">
 
         <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:paddingStart="@dimen/text_padding_start_settings"
-            android:paddingTop="@dimen/text_padding_top_settings"
-            android:paddingEnd="@dimen/text_padding_end_settings"
-            android:paddingBottom="@dimen/text_padding_bottom_settings"
-            android:text="@string/share_the_app"
-            android:textColor="@color/black"
-            android:textSize="@dimen/text_size_settings" />
+            style="@style/TextSettingsStyle"
+            android:text="@string/share_the_app" />
 
         <ImageButton
-            android:layout_width="@dimen/icon_size_settings"
-            android:layout_height="@dimen/icon_size_settings"
-            android:layout_gravity="center"
-            android:layout_marginTop="@dimen/image_button_margin_top"
-            android:layout_marginEnd="@dimen/image_button_margin_end"
-            android:layout_marginBottom="@dimen/image_button_margin_bottom"
-            android:backgroundTint="@color/white"
+            android:id="@+id/share_button"
+            style="@style/ImageButtonSettingsStyle"
             android:contentDescription="@string/share_the_app"
             android:src="@drawable/ic_share" />
 
@@ -107,25 +74,12 @@
         android:orientation="horizontal">
 
         <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:paddingStart="@dimen/text_padding_start_settings"
-            android:paddingTop="@dimen/text_padding_top_settings"
-            android:paddingEnd="@dimen/text_padding_end_settings"
-            android:paddingBottom="@dimen/text_padding_bottom_settings"
-            android:text="@string/write_in_support"
-            android:textColor="@color/black"
-            android:textSize="@dimen/text_size_settings" />
+            style="@style/TextSettingsStyle"
+            android:text="@string/write_in_support" />
 
         <ImageButton
-            android:layout_width="@dimen/icon_size_settings"
-            android:layout_height="@dimen/icon_size_settings"
-            android:layout_gravity="center"
-            android:layout_marginTop="@dimen/image_button_margin_top"
-            android:layout_marginEnd="@dimen/image_button_margin_end"
-            android:layout_marginBottom="@dimen/image_button_margin_bottom"
-            android:backgroundTint="@color/white"
+            android:id="@+id/support_button"
+            style="@style/ImageButtonSettingsStyle"
             android:contentDescription="@string/write_in_support"
             android:src="@drawable/ic_support" />
 
@@ -137,25 +91,12 @@
         android:orientation="horizontal">
 
         <TextView
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:paddingStart="@dimen/text_padding_start_settings"
-            android:paddingTop="@dimen/text_padding_top_settings"
-            android:paddingEnd="@dimen/text_padding_end_settings"
-            android:paddingBottom="@dimen/text_padding_bottom_settings"
-            android:text="@string/user_agreement"
-            android:textColor="@color/black"
-            android:textSize="@dimen/text_size_settings" />
+            style="@style/TextSettingsStyle"
+            android:text="@string/user_agreement" />
 
         <ImageButton
-            android:layout_width="@dimen/icon_size_settings"
-            android:layout_height="@dimen/icon_size_settings"
-            android:layout_gravity="center"
-            android:layout_marginTop="@dimen/image_button_margin_top"
-            android:layout_marginEnd="@dimen/image_button_margin_end"
-            android:layout_marginBottom="@dimen/image_button_margin_bottom"
-            android:backgroundTint="@color/white"
+            android:id="@+id/agreement_button"
+            style="@style/ImageButtonSettingsStyle"
             android:contentDescription="@string/user_agreement"
             android:src="@drawable/ic_arrow_forward" />
 
