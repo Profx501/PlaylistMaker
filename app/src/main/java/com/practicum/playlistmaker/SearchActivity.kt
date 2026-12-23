@@ -3,13 +3,12 @@ package com.practicum.playlistmaker
 import android.content.Context
 import android.os.Bundle
 import android.os.PersistableBundle
-import android.text.Editable
-import android.text.TextWatcher
 import android.view.View
 import android.view.inputmethod.InputMethodManager
 import android.widget.EditText
 import android.widget.ImageButton
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.widget.doOnTextChanged
 
 class SearchActivity : AppCompatActivity() {
 
@@ -21,10 +20,15 @@ class SearchActivity : AppCompatActivity() {
 
         val inputEditText = findViewById<EditText>(R.id.search_edit_text)
         val clearButton = findViewById<ImageButton>(R.id.clear_button)
+        val backButton = findViewById<ImageButton>(R.id.back_button)
 
         if (savedInstanceState != null) {
             textValue = savedInstanceState.getString(TEXT_SEARCH, TEXT_DEF)
             inputEditText.setText(textValue)
+        }
+
+        backButton.setOnClickListener {
+            finish()
         }
 
         clearButton.setOnClickListener {
@@ -34,32 +38,10 @@ class SearchActivity : AppCompatActivity() {
             inputMethodManager.hideSoftInputFromWindow(inputEditText.windowToken, 0)
         }
 
-        val simpleTextWatcher = object : TextWatcher {
-            override fun afterTextChanged(p0: Editable?) {
-                // empty
-            }
-
-            override fun beforeTextChanged(
-                p0: CharSequence?,
-                p1: Int,
-                p2: Int,
-                p3: Int
-            ) {
-                // empty
-            }
-
-            override fun onTextChanged(
-                s: CharSequence?,
-                p1: Int,
-                p2: Int,
-                p3: Int
-            ) {
-                clearButton.visibility = clearButtonVisibility(s)
-
-            }
+        inputEditText.doOnTextChanged { text, _, _, _ ->
+            textValue = text?.toString() ?: TEXT_DEF
+            clearButton.visibility = clearButtonVisibility(text)
         }
-
-        inputEditText.addTextChangedListener(simpleTextWatcher)
     }
 
 
@@ -67,12 +49,6 @@ class SearchActivity : AppCompatActivity() {
         View.GONE
     } else {
         View.VISIBLE
-    }
-
-
-    override fun onRestoreInstanceState(savedInstanceState: Bundle) {
-        super.onRestoreInstanceState(savedInstanceState)
-        textValue = savedInstanceState.getString(TEXT_SEARCH, TEXT_DEF)
     }
 
     override fun onSaveInstanceState(

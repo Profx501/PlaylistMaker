@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <style name="ButtonMainScreenStyle" parent="Widget.MaterialComponents.Button.OutlinedButton">
+    <style name="ButtonMainScreenStyle" parent="Widget.MaterialComponents.Button.UnelevatedButton">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">0dp</item>
         <item name="android:layout_weight">1</item>
@@ -67,18 +67,10 @@
         <item name="android:textColor">@color/black_200</item>
     </style>
 
-
-    <style name="SwitchStyle">
-        <item name="android:thumbTint">@color/green</item>
-        <item name="android:trackTint">@color/green_200</item>
-    </style>
-
-
     <style name="EditTextSearchStyle">
         <item name="android:backgroundTint">@color/gray_200</item>
         <item name="android:textColorHint">@color/gray_300</item>
         <item name="android:drawableTint">@color/gray_400</item>
-        <item name="android:textColor">@color/gray_400</item>
     </style>
 
 

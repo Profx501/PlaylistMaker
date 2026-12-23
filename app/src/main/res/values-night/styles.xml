@@ -55,17 +55,10 @@
     </style>
 
 
-    <style name="SwitchStyle">
-        <item name="android:thumbTint">@color/blue</item>
-        <item name="android:trackTint">@color/blue_200</item>
-    </style>
-
-
     <style name="EditTextSearchStyle">
         <item name="android:backgroundTint">@color/black_200</item>
         <item name="android:textColorHint">@color/black_200</item>
         <item name="android:drawableTint">@color/black_200</item>
-        <item name="android:textColor">@color/black_200</item>
     </style>
 
 
